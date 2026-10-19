@@ -30,6 +30,7 @@ Design practical software solutions, explore modern technologies, and continuous
 | NS-017 | Voice Assistant       | [More...](https://github.com/NebulaStack-prog/Voice-Assistant)      |    ✅️   |
 | NS-018 | Filer Quest| [More...](https://github.com/NebulaStack-prog/Filer-Quest)      |  ✅️     |
 | **NS-019** | **NebulaStack Launcher**| [More...](https://github.com/NebulaStack-prog/NebulaStack-Launcher)      |    ✅️   |
+| **NS-020** | **Relovio**| [More...](https://github.com/NebulaStack-prog/Relovio)      |    ✅️   |
 
 ## 🛠 Technology Stack
 
