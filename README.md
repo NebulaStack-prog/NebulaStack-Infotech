@@ -36,12 +36,14 @@ Design practical software solutions, explore modern technologies, and continuous
 
 * Python
 * Java
-* C#
 * OpenClaw
 * Telegram Bot API
 * Git
 * GitHub
 * HTML
+* TypeScript
+* Vite
+* CSS
 
 ## 🌌 Philosophy
 
