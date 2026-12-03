@@ -37,6 +37,7 @@ Design practical software solutions, explore modern technologies, and continuous
 | ------ | -------------- |-------| :----: |
 | **NS-023** | **NESTIMS Launcher**| [More...](https://github.com/NebulaStack-prog/NESTIMS-Launcher)      |    ✅️   |
 | **NS-024** | **Droso Path**| [More...](https://github.com/NebulaStack-prog/Droso-Path)      |    ✅️   |
+| **NS-025** | **Symforge**| [More...](https://github.com/NebulaStack-prog/Symforge)      |    ✅️   |
 
 ## 🛠 Technology Stack
 
